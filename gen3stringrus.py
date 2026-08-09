@@ -7,7 +7,7 @@ def generate_cyrillic_combinations():
     
     # Target the user's desktop directory dynamically
     desktop_path = os.path.join(os.path.expanduser("~"), "Desktop")
-    output_file = os.path.join(desktop_path, "russian_combinations.txt")
+    output_file = os.path.join(desktop_path, "russian_combinations_local_evo.txt")
     
     # Open the file and write every combination line by line
     with open(output_file, "w", encoding="utf-8") as file:
