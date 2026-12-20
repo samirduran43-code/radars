@@ -14,6 +14,10 @@ update (tactical visor - nameplate tuned for destiny with screenshot on personal
 # Destiny Tactical Visor (v7)
 
 A custom, click-through tactical Heads-Up Display (HUD) overlay built in Python for **Destiny 2**. This tool combines transparent window rendering, real-time screen capture, and computer vision to add customizable crosshairs, elemental visor tints, and automated enemy health-bar tracking on top of your gameplay.
+now with color picker on key: numpad "+"
+<img width="3440" height="1440" alt="image" src="https://github.com/user-attachments/assets/a77bde97-f3f3-413f-8402-701eb356dcea" />
+
+
 
 ---
 
