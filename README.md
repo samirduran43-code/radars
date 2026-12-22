@@ -71,7 +71,7 @@ Global keyboard hooks (`keyboard` library) allow you to toggle features on the f
 
 | Key | Action |
 | :--- | :--- |
-| `.` *(Period)* | Cycle through the 6 elemental visor tints & scanline modes |
+| `Num .` (dot)  | Cycle through the 6 elemental visor tints & scanline modes |
 | `Num 1` | Cycle crosshair colors |
 | `Num 3` | Cycle crosshair geometric shapes |
 | `Num 2` | Toggle the enemy health-bar scanner ON / OFF |
