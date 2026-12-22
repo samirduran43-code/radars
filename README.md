@@ -14,7 +14,7 @@ update (tactical visor - nameplate tuned for destiny with screenshot on personal
 # Destiny Tactical Visor (v7)
 
 
-new! jitter config
+new! jitter config (numpad 4)
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/973d0cad-3147-4ed3-b7b4-ca9b42f16b49" />
 
