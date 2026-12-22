@@ -77,7 +77,7 @@ Global keyboard hooks (`keyboard` library) allow you to toggle features on the f
 | `Num 2` | Toggle the enemy health-bar scanner ON / OFF |
 | `Num 4` | glitch/jitter options |
 | `Num +` | scanline rgb color wheel |
-| `-` *(Minus)* | Safely close the overlay and unhook keyboard listeners |
+| `Num -` | Safely close the overlay and unhook keyboard listeners |
 
 ---
 
