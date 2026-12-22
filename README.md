@@ -2,6 +2,11 @@
 Useful HTML and python radars off ai
 
 
+<img width="2597" height="1200" alt="androidwallpaper" src="https://github.com/user-attachments/assets/f7c824a0-d042-4254-bf5d-278f00e432c1" />
+
+
+
+
 <img width="1845" height="728" alt="ezgif-643d1cfdbd7c603c" src="https://github.com/user-attachments/assets/79d36ab4-19c0-49d0-afc5-3b011a19c6ed" />
 
 
