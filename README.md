@@ -101,4 +101,4 @@ Global keyboard hooks (`keyboard` library) allow you to toggle features on the f
 While this script only reads screen pixels externally and does not inject code or modify game memory, online multiplayer games like *Destiny 2* enforce strict Terms of Service and anti-cheat policies. Use automated visual overlays at your own discretion.
 
 
-post scriptum: thx helly hansen, i love you, farewell
+
