@@ -75,8 +75,8 @@ Global keyboard hooks (`keyboard` library) allow you to toggle features on the f
 | `Num 1` | Cycle crosshair colors |
 | `Num 3` | Cycle crosshair geometric shapes |
 | `Num 2` | Toggle the enemy health-bar scanner ON / OFF |
-| `Num 4` | glitch/jitter options |
-| `Num +` | scanline rgb color wheel |
+| `Num 4` | Glitch/Jitter options |
+| `Num +` | Scanline RGB color wheel |
 | `Num -` | Safely close the overlay and unhook keyboard listeners |
 
 ---
